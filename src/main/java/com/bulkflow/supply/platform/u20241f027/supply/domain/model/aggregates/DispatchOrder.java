@@ -1,5 +1,9 @@
 package com.bulkflow.supply.platform.u20241f027.supply.domain.model.aggregates;
 
+import com.bulkflow.supply.platform.u20241f027.shared.domain.model.aggregates.AbstractDomainAggregateRoot;
+import com.bulkflow.supply.platform.u20241f027.shared.domain.model.valueobjects.MaterialQuantity;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.model.events.DispatchOrderCreatedEvent;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.model.valueobjects.DispatchStatus;
 import lombok.Getter;
 
 import java.math.BigDecimal;

@@ -1,4 +1,6 @@
 package com.bulkflow.supply.platform.u20241f027.supply.infrastructure.persistence.jpa.entities;
+import com.bulkflow.supply.platform.u20241f027.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.model.valueobjects.DispatchStatus;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;

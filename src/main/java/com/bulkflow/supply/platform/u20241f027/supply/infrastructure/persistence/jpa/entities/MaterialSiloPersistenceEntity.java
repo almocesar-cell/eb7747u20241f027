@@ -1,5 +1,6 @@
 package com.bulkflow.supply.platform.u20241f027.supply.infrastructure.persistence.jpa.entities;
 
+import com.bulkflow.supply.platform.u20241f027.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;

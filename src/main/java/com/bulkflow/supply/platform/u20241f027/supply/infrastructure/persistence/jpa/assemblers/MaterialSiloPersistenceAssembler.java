@@ -1,6 +1,8 @@
 package com.bulkflow.supply.platform.u20241f027.supply.infrastructure.persistence.jpa.assemblers;
 
+import com.bulkflow.supply.platform.u20241f027.shared.domain.model.valueobjects.MaterialQuantity;
 import com.bulkflow.supply.platform.u20241f027.supply.domain.model.aggregates.MaterialSilo;
+import com.bulkflow.supply.platform.u20241f027.supply.infrastructure.persistence.jpa.entities.MaterialSiloPersistenceEntity;
 
 public final class MaterialSiloPersistenceAssembler {
 

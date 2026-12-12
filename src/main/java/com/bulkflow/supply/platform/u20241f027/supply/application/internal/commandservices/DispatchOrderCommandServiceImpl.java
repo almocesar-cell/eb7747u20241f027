@@ -1,5 +1,15 @@
 package com.bulkflow.supply.platform.u20241f027.supply.application.internal.commandservices;
 
+import com.bulkflow.supply.platform.u20241f027.shared.application.result.ApplicationError;
+import com.bulkflow.supply.platform.u20241f027.shared.application.result.Result;
+import com.bulkflow.supply.platform.u20241f027.shared.domain.model.valueobjects.MaterialQuantity;
+import com.bulkflow.supply.platform.u20241f027.shared.infrastructure.events.DomainEventPublisher;
+import com.bulkflow.supply.platform.u20241f027.supply.application.commands.CreateDispatchOrderCommand;
+import com.bulkflow.supply.platform.u20241f027.supply.application.commandservices.DispatchOrderCommandService;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.exceptions.SupplyDomainException;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.model.aggregates.DispatchOrder;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.repositories.DispatchOrderRepository;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.repositories.MaterialSiloRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

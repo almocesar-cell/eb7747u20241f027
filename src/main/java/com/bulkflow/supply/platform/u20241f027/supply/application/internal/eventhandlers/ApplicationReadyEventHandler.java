@@ -1,5 +1,8 @@
 package com.bulkflow.supply.platform.u20241f027.supply.application.internal.eventhandlers;
 
+import com.bulkflow.supply.platform.u20241f027.shared.domain.model.valueobjects.MaterialQuantity;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.model.aggregates.MaterialSilo;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.repositories.MaterialSiloRepository;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Component;

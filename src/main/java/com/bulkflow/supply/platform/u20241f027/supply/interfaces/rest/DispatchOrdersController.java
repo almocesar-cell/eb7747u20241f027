@@ -1,5 +1,6 @@
 package com.bulkflow.supply.platform.u20241f027.supply.interfaces.rest;
 
+import com.bulkflow.supply.platform.u20241f027.shared.interfaces.rest.transform.ResponseEntityAssembler;
 import com.bulkflow.supply.platform.u20241f027.supply.application.commandservices.DispatchOrderCommandService;
 import com.bulkflow.supply.platform.u20241f027.supply.interfaces.rest.resources.CreateDispatchOrderResource;
 import com.bulkflow.supply.platform.u20241f027.supply.interfaces.rest.transform.CreateDispatchOrderCommandFromResourceAssembler;

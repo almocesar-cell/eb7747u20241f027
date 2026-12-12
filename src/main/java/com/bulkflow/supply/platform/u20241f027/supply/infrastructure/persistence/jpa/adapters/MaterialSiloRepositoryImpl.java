@@ -1,5 +1,9 @@
 package com.bulkflow.supply.platform.u20241f027.supply.infrastructure.persistence.jpa.adapters;
 
+import com.bulkflow.supply.platform.u20241f027.supply.domain.model.aggregates.MaterialSilo;
+import com.bulkflow.supply.platform.u20241f027.supply.domain.repositories.MaterialSiloRepository;
+import com.bulkflow.supply.platform.u20241f027.supply.infrastructure.persistence.jpa.assemblers.MaterialSiloPersistenceAssembler;
+import com.bulkflow.supply.platform.u20241f027.supply.infrastructure.persistence.jpa.repositories.MaterialSiloPersistenceRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
