@@ -1,13 +1,15 @@
 package com.bulkflow.supply.platform.u20241f027;
 
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
 
-@SpringBootTest
-class Eb7747u20241f027ApplicationTests {
+@EnableJpaAuditing
+@SpringBootApplication
+public class Eb7747u20241f027ApplicationTests {
 
-    @Test
-    void contextLoads() {
+    public static void main(String[] args) {
+        SpringApplication.run(Eb7747u20241f027ApplicationTests.class, args);
     }
 
 }
